@@ -1,0 +1,23 @@
+Weather Dashboard
+
+What This Project Does
+ A small website where you type a city name and see the weather.
+
+
+Features:
+Search weather by city
+Show current temperature, humidity, wind, and weather icon
+Show simple 5-day forecast
+Basic icons and small animations
+Shows error messages if city not found or API fails
+
+Tools Used:
+HTML
+CSS
+JavaScript
+Weather API
+
+Final Output:
+A clean and easy weather dashboard that shows:
+Today's weather
+Next 5 days' weather

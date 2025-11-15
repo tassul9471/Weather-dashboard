@@ -1,0 +1,185 @@
+/* -----------------------------------------------------
+   GLOBAL / BODY
+----------------------------------------------------- */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(145deg, #140536, #443268, #614c94);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    color: #fff;
+    overflow: hidden;
+}
+
+/* Animated gradient */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* -----------------------------------------------------
+   SCREEN SWITCHING
+----------------------------------------------------- */
+.screen {
+    display: none;
+    height: 100vh;
+    padding: 20px;
+}
+
+.screen.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* -----------------------------------------------------
+   PAGE 1 (WELCOME SCREEN)
+----------------------------------------------------- */
+.intro-container {
+    text-align: center;
+    max-width: 350px;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 35px 20px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(255,255,255,0.15);
+}
+
+.title {
+    font-size: 45px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.title span {
+    color: #ffd43b;
+    text-shadow: 0 0 15px #ffd43b;
+}
+
+.subtitle {
+    margin: 15px 0;
+    font-size: 16px;
+    opacity: 0.95;
+    line-height: 1.4;
+}
+
+.start-btn {
+    background: #ffd43b;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 16px;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #000;
+    box-shadow: 0 4px 20px rgba(255,212,59,0.4);
+    transition: 0.3s ease;
+}
+
+.start-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 25px rgba(255,212,59,0.6);
+}
+
+/* -----------------------------------------------------
+   PAGE 2 (MAIN WEATHER APP)
+----------------------------------------------------- */
+#weather-app {
+    flex-direction: column;
+    padding: 25px;
+    width: 100%;
+    max-width: 420px;
+    margin: auto;
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+#cityInput {
+    flex: 1;
+    padding: 14px;
+    border-radius: 15px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    backdrop-filter: blur(8px);
+}
+
+#cityInput::placeholder {
+    color: #ddd;
+}
+
+#searchBtn {
+    background: #ffd43b;
+    border: none;
+    padding: 14px 18px;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #000;
+    font-weight: 600;
+    box-shadow: 0 0 15px rgba(255,212,59,0.5);
+    transition: 0.3s ease;
+}
+
+#searchBtn:hover {
+    transform: scale(1.06);
+}
+
+/* -----------------------------------------------------
+   CURRENT WEATHER BOX
+----------------------------------------------------- */
+.weather-box {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 22px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(255,255,255,0.15);
+}
+
+/* -----------------------------------------------------
+   FORECAST
+----------------------------------------------------- */
+.forecast-title {
+    margin-top: 28px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.forecast-item {
+    background: rgba(255,255,255,0.15);
+    border-radius: 18px;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    transition: 0.25s ease;
+}
+
+.forecast-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(255,255,255,0.25);
+}
